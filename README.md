@@ -10,7 +10,12 @@ Precision-fade barbering site for **Kai Kuts** (`@kai.kut.it`). Dark navy and go
 - `images/` — cut photos used in the hero and work rotators
 - `favicon.svg` — tab icon
 
-Open `index.html` in a browser, or drop the folder on GitHub Pages.
+Live site: **https://kaikutsit.com**
+
+Open `index.html` in a browser, or use GitHub Pages. Point the domain at GitHub Pages with these DNS records:
+
+- **A** `@` → `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
+- **CNAME** `www` → `jeremiahcox1717-a11y.github.io`
 
 ## When shop details arrive
 
